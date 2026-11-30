@@ -2,30 +2,47 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Impressum — Chasing Flow</title>
   <meta name="description" content="Impressum of Chasing Flow, a Swiss iOS app studio.">
-  <meta name="theme-color" content="#aee4ff">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f0ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f0e" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&amp;family=Instrument+Serif:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="legal">
-  <main class="legal-wrap">
+<body class="page">
 
-    <a class="legal-brand" href="index.html">CHASING FLOW<br>iOS · SWITZERLAND</a>
+  <a class="skip" href="#main">Skip to the text</a>
 
-    <h1 class="legal-title">Impressum.</h1>
-    <p class="legal-sub">The formal side of the flow — who is responsible for this site.</p>
+  <header class="head">
+    <div class="wrap head-in">
+      <a class="mark" href="/" aria-label="Chasing Flow — home"><svg class="mark-svg" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true" focusable="false"><circle class="mark-stone" cx="5" cy="5" r="5" fill="currentColor"/></svg>Chasing Flow</a>
+      <div class="head-slot">
+        <p class="label head-meta">Independent iOS studio <span aria-hidden="true">—</span> Switzerland</p>
+      </div>
+      <nav class="nav" aria-label="Site">
+        <a class="label" href="/"><svg class="ico ico-back" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path d="M15 6H2M6.5 1.5 2 6l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.25"/></svg>Back to the site</a>
+      </nav>
+    </div>
+  </header>
 
-    <div class="legal-card">
+  <main class="doc wrap" id="main">
+
+    <header class="doc-head">
+      <h1 class="doc-title">Impressum.</h1>
+      <p class="doc-sub">Who is responsible for this website.</p>
+    </header>
+
+    <div class="doc-body">
       <section>
-        <h2 class="legal-kicker">RESPONSIBLE FOR THIS WEBSITE</h2>
+        <h2 class="label">RESPONSIBLE FOR THIS WEBSITE</h2>
         <p>
           Chasing Flow<br>
           Martino Tschudi<br>
@@ -34,30 +51,41 @@
       </section>
 
       <section>
-        <h2 class="legal-kicker">CONTACT</h2>
-        <p><a class="legal-email" href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a></p>
+        <h2 class="label">CONTACT</h2>
+        <p><a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a></p>
       </section>
 
       <section>
-        <h2 class="legal-kicker">RESPONSIBLE FOR CONTENT</h2>
+        <h2 class="label">RESPONSIBLE FOR CONTENT</h2>
         <p>Martino Tschudi</p>
       </section>
 
       <section>
-        <h2 class="legal-kicker">DISCLAIMER</h2>
+        <h2 class="label">DISCLAIMER</h2>
         <p>All content on this site is created with care, but we cannot guarantee that it is complete, correct or current. Linked third-party pages — including App Store pages — are the responsibility of their operators.</p>
       </section>
 
       <section>
-        <h2 class="legal-kicker">COPYRIGHT</h2>
-        <p>All text and design on this site © Chasing Flow. The scenery is drawn in code — feel free to be inspired, not to copy.</p>
+        <h2 class="label">COPYRIGHT</h2>
+        <p>All text and design on this site © Chasing Flow.</p>
       </section>
     </div>
 
-    <a class="pill pill--hunt legal-back" href="index.html">← BACK TO THE FLOW</a>
-
-    <p class="legal-foot">© 2026 CHASING FLOW · MADE IN SWITZERLAND</p>
-
   </main>
+
+  <footer class="foot foot--doc">
+    <div class="wrap">
+      <span class="rule"></span>
+      <div class="foot-grid">
+        <p class="label foot-legal">© 2026 Chasing Flow <span aria-hidden="true">·</span> Made in Switzerland</p>
+        <nav class="foot-nav" aria-label="Legal">
+          <a class="label" href="impressum.html" aria-current="page">Impressum</a>
+          <a class="label" href="privacy.html">Privacy</a>
+          <a class="label foot-top" href="#top">Top <svg class="ico" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 11V1.5M1.5 6 6 1.5 10.5 6" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
