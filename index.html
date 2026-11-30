@@ -2,177 +2,278 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chasing Flow — Lose the noise. Find the flow.</title>
-  <meta name="description" content="Chasing Flow is a Swiss iOS studio building apps for the pursuits that take us into flow — HuntMate for the hunt in Graubünden, Lake Zürich for open water.">
-  <meta name="theme-color" content="#aee4ff">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chasing Flow — Independent iOS studio in Switzerland</title>
+  <meta name="description" content="Chasing Flow is an independent iOS studio in Switzerland. Apps so far: HuntMate, for hunting in Graubünden, and Lake Zürich, for boating on the lake.">
   <link rel="canonical" href="https://www.chasingflow.ch/">
+
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Chasing Flow">
-  <meta property="og:title" content="Chasing Flow — Lose the noise. Find the flow.">
-  <meta property="og:description" content="A Swiss iOS studio building apps for the pursuits that take us into flow — HuntMate for the hunt in Graubünden, Lake Zürich for open water.">
+  <meta property="og:title" content="Chasing Flow — Independent iOS studio in Switzerland">
+  <meta property="og:description" content="Independent iOS studio in Switzerland. Apps so far: HuntMate and Lake Zürich.">
   <meta property="og:url" content="https://www.chasingflow.ch/">
-  <meta name="twitter:card" content="summary">
-  <!-- TODO(client): og:image once a brand asset exists -->
-  <!-- TODO(client): Smart App Banners once App Store IDs exist, e.g.
-       <meta name="apple-itunes-app" content="app-id=XXXXXXXXXX"> -->
+  <meta property="og:image" content="https://www.chasingflow.ch/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chasing Flow — Small, focused apps for iPhone.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f0ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f0e" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&amp;family=Instrument+Serif:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <!-- Reveal-hiding is gated behind html.js. If main.js never arrives, the gate re-opens. -->
+  <script>
+    (function (d) {
+      d.className += ' js';
+      setTimeout(function () { if (!/\bready\b/.test(d.className)) d.className = d.className.replace(/\bjs\b/, ''); }, 3000);
+    })(document.documentElement);
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
 </head>
 <body>
 
-  <!-- Full-viewport scene: sky → peaks → water → Eden light. Painted by main.js. -->
-  <canvas id="cv" aria-hidden="true"></canvas>
+  <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+    <symbol id="a-out" viewBox="0 0 12 12"><path d="M2.5 9.5 9.5 2.5M3.5 2.5h6v6" fill="none" stroke="currentColor" stroke-width="1.25"/></symbol>
+    <symbol id="a-right" viewBox="0 0 16 12"><path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.25"/></symbol>
+    <symbol id="a-up" viewBox="0 0 12 12"><path d="M6 11V1.5M1.5 6 6 1.5 10.5 6" fill="none" stroke="currentColor" stroke-width="1.25"/></symbol>
+  </svg>
 
-  <!-- Flow meter HUD — mix-blend-mode:difference keeps it legible over sky and water -->
-  <div class="hud" aria-hidden="true">
-    <div class="hud-flow" id="flowV">FLOW 0%</div>
-    <div class="hud-zone" id="zoneC">THE NOISE</div>
-  </div>
+  <a class="skip" href="#apps">Skip to the apps</a>
 
-  <main class="content">
-
-    <section class="hero">
-      <p class="hero-label">CHASING FLOW<br>iOS · SWITZERLAND</p>
-      <div>
-        <h1 class="hero-title">
-          <span class="hl" id="hl1">Lose</span><br>
-          <span class="hl" id="hl2">the noise.</span><br>
-          <span class="hl" id="hl3">Find</span><br>
-          <span class="hl" id="hl4"><span class="hueflow">the flow.</span></span>
-        </h1>
-        <p class="hero-tagline">a stream at dawn, a ridge at 2,000 m, open water, an empty road.</p>
+  <!-- The header stays. Once the hero's readout has scrolled away, its middle slot shows the noise instead. -->
+  <header class="head">
+    <div class="wrap head-in">
+      <a class="mark" href="#top" aria-label="Chasing Flow — back to top"><svg class="mark-svg" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true" focusable="false"><circle class="mark-stone" cx="5" cy="5" r="5" fill="currentColor"/></svg>Chasing Flow</a>
+      <div class="head-slot">
+        <p class="label head-meta">Independent iOS studio <span aria-hidden="true">—</span> Switzerland</p>
+        <p class="label head-noise" aria-hidden="true"><span class="head-noise-k">Noise</span><span class="num" data-noise>0.00</span><span class="state" data-state>Laminar</span></p>
       </div>
-      <div class="cue" id="cueWrap"><span>FOLLOW THE SUN ↓</span></div>
+      <nav class="nav" aria-label="Sections">
+        <a class="label" href="#apps">Apps</a>
+        <a class="label" href="#studio">Studio</a>
+        <a class="label" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ───────────── Hero: the headline, and Fig. 1 ───────────── -->
+    <section class="hero" aria-labelledby="soul">
+      <canvas class="stream" data-stream="hero" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <p class="label hero-eyebrow" data-reveal>Independent iOS studio <span aria-hidden="true">—</span> Switzerland</p>
+        <h1 id="soul" class="soul" data-split>Small, focused apps for iPhone.</h1>
+        <p class="lede" data-reveal style="--d:.55s">So far, one for hunting in Graubünden and one for boating on Lake Zürich.</p>
+        <div class="band" data-band aria-hidden="true"></div>
+        <p class="cap label" data-reveal style="--d:.8s">
+          <span class="cap-no">Fig. 1</span>
+          <span>Streamlines around a stone. <span class="cap-hint">Interactive.</span></span>
+        </p>
+        <p class="readout label" data-reveal style="--d:.9s" aria-hidden="true">
+          <span>Noise</span><span class="num" data-noise>0.00</span><span class="state" data-state>Laminar</span>
+        </p>
+      </div>
     </section>
 
-    <section class="manifesto" data-reveal>
-      <p class="manifesto-line">Flow. The world goes quiet and what's in front of you is all there is.</p>
-      <p class="manifesto-kicker">WE BUILD APPS FOR THE PURSUITS THAT TAKE US THERE</p>
+    <!-- ───────────── Apps: an index. A new app is one more <li class="app">. ─────────────
+         Per app: --shot-ar / --shot-pos crop the store frames to the device (no captions),
+         --shot-bg is the frame's own ground. data-title is the short caption under the strip. -->
+    <section class="sec" id="apps" aria-labelledby="apps-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="rule" data-rule="section"></span>
+          <h2 class="label sec-label" id="apps-h"><span class="sec-no">01</span>Apps</h2>
+          <p class="sec-lead" data-split>Two so far.</p>
+        </div>
+
+        <ol class="index">
+
+          <li class="app" data-ink style="--shot-ar:369/592; --shot-pos:50% 100%; --shot-bg:#14351f">
+            <span class="rule" data-rule></span>
+            <div class="app-text">
+              <p class="label app-no" data-reveal>A/01</p>
+              <h3 class="app-name" data-reveal style="--d:.05s">
+                <img class="app-icon" src="assets/hunt/icon.webp" width="186" height="186" alt="" decoding="async">
+                <span class="app-title">HuntMate</span>
+              </h3>
+              <p class="app-blurb" data-reveal style="--d:.1s">The hunting companion for Graubünden. Zones, seasons and quota on the Swiss topo map.</p>
+              <p class="app-links" data-reveal style="--d:.15s">
+                <a class="btn app-store" href="https://apps.apple.com/ch/app/huntmate/id6787213734" target="_blank" rel="noopener"><span><span class="sr">HuntMate on the </span>App Store<span class="sr"> (opens in a new tab)</span></span><svg class="ico" aria-hidden="true"><use href="#a-out"/></svg></a>
+                <a class="link link--quiet" href="huntmate-privacy.html" aria-label="HuntMate privacy policy">Privacy</a>
+              </p>
+            </div>
+            <div class="shots">
+              <div class="strip" role="group" aria-label="HuntMate app screenshots">
+                <figure class="tile" style="--i:0" data-title="Home"><img src="assets/hunt/01-home.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="HuntMate home screen: map, calendar, quota, wildlife and emergency contacts"></figure>
+                <figure class="tile" style="--i:1" data-title="Zones"><img src="assets/hunt/02-zones.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Hunting zones on the Swiss topo map: reserves, protected areas, trails, slope and contours"></figure>
+                <figure class="tile" style="--i:2" data-title="Location"><img src="assets/hunt/03-location.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Current position with elevation, coordinates and hunting sector, also offline"></figure>
+                <figure class="tile" style="--i:3" data-title="Calendar"><img src="assets/hunt/04-calendar.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Hunting calendar with hours, permitted species and rules for each day of the season"></figure>
+                <figure class="tile" style="--i:4" data-title="Harvest log"><img src="assets/hunt/05-harvest.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Harvest log with the remaining quota per class"></figure>
+                <figure class="tile" style="--i:5" data-title="Route"><img src="assets/hunt/06-route.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Route planning with distance and elevation profile"></figure>
+              </div>
+              <p class="label shot-cap" data-cap aria-hidden="true"></p>
+            </div>
+          </li>
+
+          <li class="app" data-ink style="--shot-ar:369/592; --shot-pos:50% 72.5%; --shot-bg:#f5f9fc">
+            <span class="rule" data-rule></span>
+            <div class="app-text">
+              <p class="label app-no" data-reveal>A/02</p>
+              <h3 class="app-name" data-reveal style="--d:.05s">
+                <img class="app-icon" src="assets/lake/icon.webp" width="186" height="186" alt="" decoding="async">
+                <span class="app-title">Lake Zürich</span>
+              </h3>
+              <p class="app-blurb" data-reveal style="--d:.1s">Navigation for Lake Zürich. Moorings, speed zones, anchor alarm and live lake weather on one chart.</p>
+              <p class="app-links" data-reveal style="--d:.15s">
+                <a class="btn app-store" href="https://apps.apple.com/ch/app/lake-zurich/id6746028065" target="_blank" rel="noopener"><span><span class="sr">Lake Zürich on the </span>App Store<span class="sr"> (opens in a new tab)</span></span><svg class="ico" aria-hidden="true"><use href="#a-out"/></svg></a>
+                <a class="link link--quiet" href="lakezurich-privacy.html" aria-label="Lake Zürich privacy policy">Privacy</a>
+              </p>
+            </div>
+            <div class="shots">
+              <div class="strip" role="group" aria-label="Lake Zürich app screenshots">
+                <figure class="tile" style="--i:0" data-title="The chart"><img src="assets/lake/01-hero.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Boating chart of Lake Zürich with harbours and moorings"></figure>
+                <figure class="tile" style="--i:1" data-title="Speed zones"><img src="assets/lake/02-speed-zones.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Current speed next to the speed limit of the zone"></figure>
+                <figure class="tile" style="--i:2" data-title="Moorings, food, fuel"><img src="assets/lake/03-pois.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Moorings, restaurants and fuel stations around the lake"></figure>
+                <!-- In this frame the last caption line and a floating chip share the same rows;
+                     the mask lifts that one word out so the crop stays clean. -->
+                <figure class="tile tile--mask" style="--i:3; --mask-at:50% 0; --mask-size:26% 4.6%" data-title="Navigation"><img src="assets/lake/04-navigation.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Course, distance and arrival time to a mooring"></figure>
+                <figure class="tile" style="--i:4" data-title="Anchor alarm"><img src="assets/lake/05-anchor-alarm.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Anchor alarm that alerts you if the boat drifts"></figure>
+                <figure class="tile" style="--i:5" data-title="Lake weather"><img src="assets/lake/06-weather.webp" width="369" height="800" loading="lazy" decoding="async"
+                  alt="Live lake weather from the Mythenquai station: water, wind and level"></figure>
+              </div>
+              <p class="label shot-cap" data-cap aria-hidden="true"></p>
+            </div>
+          </li>
+
+        </ol>
+
+        <div class="index-end">
+          <span class="rule" data-rule></span>
+          <p class="label" data-reveal>More to come.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="app app--hunt">
-      <p class="app-kicker" data-reveal>ALTITUDE 2,000 M — THE HUNT</p>
-      <article class="card card--hunt" data-reveal>
-        <div class="card-head">
-          <img class="icon-slot icon-slot--filled" src="assets/hunt/icon.webp" width="186" height="186" alt="" loading="lazy" decoding="async">
-          <div>
-            <h2 class="app-name">HuntMate</h2>
-            <p class="app-meta">HUNTING · GRAUBÜNDEN</p>
+    <!-- ───────────── Studio ───────────── -->
+    <section class="sec" id="studio" aria-labelledby="studio-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="rule" data-rule="section"></span>
+          <h2 class="label sec-label" id="studio-h"><span class="sec-no">02</span>Studio</h2>
+          <p class="sec-lead sec-lead--long" data-split>The name comes from the flow state: being fully absorbed in what you are doing. The apps are designed to support that, and otherwise stay out of the way.</p>
+        </div>
+
+        <div class="studio-body">
+          <!-- the page's one number, set large. Rendered live by main.js; absent without it. -->
+          <div class="gauge" aria-hidden="true">
+            <p class="gauge-num" data-noise>0.00</p>
+            <p class="label gauge-cap">Noise level of Fig. 1, live. Scrolling raises it.</p>
+          </div>
+
+          <ol class="tenets">
+            <li class="tenet" data-ink>
+              <span class="rule" data-rule></span>
+              <span class="label tenet-no" data-reveal>S/01</span>
+              <h3 class="tenet-h" data-reveal style="--d:.05s">Built for own use.</h3>
+              <p class="tenet-p" data-reveal style="--d:.1s">Each app started as a tool we wanted for ourselves.</p>
+            </li>
+            <li class="tenet" data-ink>
+              <span class="rule" data-rule></span>
+              <span class="label tenet-no" data-reveal>S/02</span>
+              <h3 class="tenet-h" data-reveal style="--d:.05s">No accounts, no tracking.</h3>
+              <p class="tenet-p" data-reveal style="--d:.1s">No sign-up, no ads, no analytics. Your data stays on your device.</p>
+            </li>
+            <li class="tenet" data-ink>
+              <span class="rule" data-rule></span>
+              <span class="label tenet-no" data-reveal>S/03</span>
+              <h3 class="tenet-h" data-reveal style="--d:.05s">One job per app.</h3>
+              <p class="tenet-p" data-reveal style="--d:.1s">Each app covers one activity and leaves out the rest.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Contact ───────────── -->
+    <section class="sec sec--contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="rule" data-rule="section"></span>
+          <div class="sec-side">
+            <h2 class="label sec-label" id="contact-h"><span class="sec-no">03</span>Contact</h2>
+          </div>
+          <div class="contact-body">
+            <p class="sec-lead" data-split>Get in touch.</p>
+            <p class="contact-note" data-reveal style="--d:.15s">Questions, feedback or feature requests. We reply by email.</p>
+
+            <form class="contact-form" id="contactForm" method="POST" action="https://api.web3forms.com/submit">
+              <!-- Web3Forms public access key — submissions are forwarded to the studio inbox. -->
+              <input type="hidden" name="access_key" value="74a05639-ad5d-4558-909b-7c126608e9c2">
+              <input type="hidden" name="subject" value="New message via chasingflow.ch">
+              <input type="hidden" name="from_name" value="chasingflow.ch">
+              <!-- honeypot: off-screen for people, tempting to bots -->
+              <input type="checkbox" name="botcheck" class="contact-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <label class="field" data-ink data-reveal style="--d:.2s">
+                <span class="label field-label">Your email</span>
+                <input class="field-input" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+                <span class="rule" data-rule></span>
+              </label>
+              <label class="field" data-ink data-reveal style="--d:.27s">
+                <span class="label field-label">Message</span>
+                <textarea class="field-input" name="message" rows="4" required></textarea>
+                <span class="rule" data-rule></span>
+              </label>
+
+              <div class="form-foot" data-reveal style="--d:.34s">
+                <button type="submit" class="btn contact-send"><span>Send</span><svg class="ico" aria-hidden="true"><use href="#a-right"/></svg></button>
+                <p class="contact-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
           </div>
         </div>
-        <p class="app-blurb">The hunting companion for Graubünden. Zones, seasons and quota on the Swiss topo map.</p>
-        <div class="shot-slot shot-slot--filled" role="group" aria-label="HuntMate app screenshots">
-          <img src="assets/hunt/01-home.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="HuntMate — everything for the hunt in Graubünden: map, calendar, quota, wildlife and emergencies in one place">
-          <img src="assets/hunt/02-zones.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Know your zones — reserves, protected areas, trails, slope and elevation contours on the Swiss topo map">
-          <img src="assets/hunt/03-location.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Where are you? Elevation, coordinates and hunting sector — instantly, even offline">
-          <img src="assets/hunt/04-calendar.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="What's huntable today — hunting hours, permitted species and rules for every day of the season">
-          <img src="assets/hunt/05-harvest.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Always within quota — log every harvest by the rules, blocked classes included">
-          <img src="assets/hunt/06-route.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Plan the climb — route, distance and elevation profile before you set off">
-        </div>
-        <!-- TODO(client): real App Store URL; then add target="_blank" rel="noopener" -->
-        <a class="pill pill--hunt" href="#" title="App Store link coming">APP STORE ↗</a>
-      </article>
-    </section>
-
-    <section class="transition">
-      <div class="ghost" aria-hidden="true">FLOW</div>
-      <div class="transition-inner" data-reveal>
-        <p class="transition-line">Then we chase it<br>down to the water.</p>
-        <p class="transition-kicker">LAKE ZÜRICH · OPEN WATER</p>
       </div>
     </section>
-
-    <!-- The water surface: this marker's document Y anchors the canvas crossing -->
-    <div id="waterMark" aria-hidden="true"></div>
-
-    <section class="app app--lake">
-      <p class="app-kicker" data-reveal>INTO THE BLUE — THE LAKE</p>
-      <article class="card card--lake" data-reveal>
-        <div class="card-head">
-          <img class="icon-slot icon-slot--filled" src="assets/lake/icon.webp" width="186" height="186" alt="" loading="lazy" decoding="async">
-          <div>
-            <h2 class="app-name">Lake Zürich</h2>
-            <p class="app-meta">NAVIGATION · ON THE WATER</p>
-          </div>
-        </div>
-        <p class="app-blurb">Navigation for Lake Zürich. Moorings, speed zones, anchor alarm and live lake weather on one chart.</p>
-        <div class="shot-slot shot-slot--filled" role="group" aria-label="Lake Zürich app screenshots">
-          <img src="assets/lake/01-hero.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Lake Zurich in your pocket — the boating map for the Zürisee, with harbors and moorings">
-          <img src="assets/lake/02-speed-zones.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Speed zones, live — your speed and the limit, always in view">
-          <img src="assets/lake/03-pois.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Moorings, food and fuel — every stop on the lake, one tap away">
-          <img src="assets/lake/04-navigation.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Course, distance and ETA — straight-line guidance to any mooring">
-          <img src="assets/lake/05-anchor-alarm.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="The anchor alarm keeps watch — wakes you if your boat drifts">
-          <img src="assets/lake/06-weather.webp" width="369" height="800" loading="lazy" decoding="async"
-               alt="Lake weather, live — water, wind and level from Mythenquai">
-        </div>
-        <a class="pill pill--lake" href="https://apps.apple.com/ch/app/lake-zurich/id6746028065" target="_blank" rel="noopener">APP STORE ↗</a>
-      </article>
-    </section>
-
-    <section class="passion">
-      <div class="ghost ghost--quiet" aria-hidden="true">QUIET</div>
-      <div class="passion-inner" data-reveal>
-        <h2 class="passion-line">Built for ourselves first.</h2>
-        <p class="passion-copy">Both apps exist because we wanted them ourselves. They're in use year-round, and what doesn't hold up outside gets fixed.</p>
-      </div>
-    </section>
-
-    <section class="contact">
-      <div data-reveal>
-        <h2 class="contact-title">Drop a line.</h2>
-        <form class="contact-form" id="contactForm" method="POST" action="https://api.web3forms.com/submit">
-          <!-- Web3Forms public access key — submissions are forwarded to the studio inbox. -->
-          <input type="hidden" name="access_key" value="74a05639-ad5d-4558-909b-7c126608e9c2">
-          <input type="hidden" name="subject" value="New message via chasingflow.ch">
-          <input type="hidden" name="from_name" value="chasingflow.ch">
-          <!-- honeypot: off-screen for people, tempting to bots -->
-          <input type="checkbox" name="botcheck" class="contact-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-          <label class="contact-field">
-            <span class="contact-flabel">YOUR EMAIL</span>
-            <input class="contact-input" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
-          </label>
-          <label class="contact-field">
-            <span class="contact-flabel">MESSAGE</span>
-            <textarea class="contact-input" name="message" rows="4" required placeholder="Questions, feedback, a feature you wish existed…"></textarea>
-          </label>
-
-          <button type="submit" class="contact-send">SEND ↗</button>
-          <p class="contact-status" role="status" aria-live="polite"></p>
-        </form>
-        <p class="contact-note">Chasing Flow is a Swiss iOS studio. Questions, feedback and feature requests are always welcome — we reply by email.</p>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <p class="footer-flow">— FLOW 100% · BOTTOM OF THE LAKE<br>NOTHING LEFT TO SCROLL.</p>
-      <div class="footer-links">
-        <a href="impressum.html">IMPRESSUM</a>
-        <a href="privacy.html">PRIVACY</a>
-      </div>
-      <p class="footer-legal">© 2026 CHASING FLOW · MADE IN SWITZERLAND</p>
-    </footer>
 
   </main>
+
+  <!-- ───────────── Footer: Fig. 2, the stream at rest ───────────── -->
+  <footer class="foot">
+    <div class="foot-fig">
+      <canvas class="stream" data-stream="foot" aria-hidden="true"></canvas>
+      <div class="band" data-band aria-hidden="true"></div>
+    </div>
+    <div class="wrap foot-grid">
+      <p class="label foot-cap"><span class="cap-no">Fig. 2</span><span>Laminar flow.</span></p>
+      <p class="label foot-legal">© 2026 Chasing Flow <span aria-hidden="true">·</span> Made in Switzerland</p>
+      <nav class="foot-nav" aria-label="Legal">
+        <a class="label" href="impressum.html">Impressum</a>
+        <a class="label" href="privacy.html">Privacy</a>
+        <a class="label foot-top" href="#top">Top <svg class="ico" aria-hidden="true"><use href="#a-up"/></svg></a>
+      </nav>
+    </div>
+  </footer>
 
 </body>
 </html>

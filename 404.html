@@ -2,36 +2,73 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>404 — Chasing Flow</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#aee4ff">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f0ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f0e" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&amp;family=Instrument+Serif:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <!-- GitHub Pages serves this file for a missing page at any depth: every URL here is root-absolute. -->
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body class="legal">
-  <main class="legal-wrap">
+<body class="page">
 
-    <a class="legal-brand" href="/">CHASING FLOW<br>iOS · SWITZERLAND</a>
-
-    <div class="nf-hero">
-      <div class="ghost" aria-hidden="true">404</div>
-      <div class="nf-inner">
-        <p class="nf-kicker">404 · OFF THE MAP</p>
-        <h1 class="nf-title">Lost the page.</h1>
-        <p class="nf-line">It's out there somewhere — a ridge at 2,000 m, open water, an empty road.</p>
-        <a class="pill pill--hunt" href="/">← BACK TO THE FLOW</a>
+  <header class="head">
+    <div class="wrap head-in">
+      <a class="mark" href="/" aria-label="Chasing Flow — home"><svg class="mark-svg" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true" focusable="false"><circle class="mark-stone" cx="5" cy="5" r="5" fill="currentColor"/></svg>Chasing Flow</a>
+      <div class="head-slot">
+        <p class="label head-meta">Independent iOS studio <span aria-hidden="true">—</span> Switzerland</p>
       </div>
     </div>
+  </header>
 
-    <p class="legal-foot">© 2026 CHASING FLOW · MADE IN SWITZERLAND</p>
-
+  <!-- Fig. 404: the hero's stream, at rest, with nothing in it. Lines and tracers are CSS only. -->
+  <main class="nf">
+    <div class="wrap nf-grid">
+      <p class="label nf-status"><span>Status</span> <span class="num">404</span> <span>Not found</span></p>
+      <h1 class="soul">Nothing at this address.</h1>
+      <p class="lede">The page may have moved or been removed.</p>
+      <p class="nf-go"><a class="btn" href="/"><svg class="ico ico-back" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path d="M15 6H2M6.5 1.5 2 6l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.25"/></svg><span>Back to home</span></a></p>
+      <div class="nf-band" aria-hidden="true">
+        <span class="nf-tr" style="--n:3; --w:58px; --x:64vw; --t:31s; --dl:-20s"></span>
+        <span class="nf-tr" style="--n:6; --w:96px; --x:18vw; --t:24s; --dl:-4s"></span>
+        <span class="nf-tr" style="--n:8; --w:44px; --x:82vw; --t:19s; --dl:-15s"></span>
+        <span class="nf-tr" style="--n:10; --w:120px; --x:41vw; --t:16s; --dl:-7s"></span>
+        <span class="nf-tr" style="--n:12; --w:70px; --x:6vw; --t:17s; --dl:-1s"></span>
+        <span class="nf-tr" style="--n:13; --w:52px; --x:71vw; --t:18s; --dl:-12s"></span>
+        <span class="nf-tr" style="--n:15; --w:104px; --x:29vw; --t:22s; --dl:-6s"></span>
+        <span class="nf-tr" style="--n:18; --w:64px; --x:52vw; --t:27s; --dl:-14s"></span>
+        <span class="nf-tr" style="--n:21; --w:88px; --x:88vw; --t:33s; --dl:-29s"></span>
+        <span class="nf-tr" style="--n:24; --w:48px; --x:12vw; --t:36s; --dl:-3s"></span>
+        <span class="nf-tr" style="--n:27; --w:76px; --x:60vw; --t:21s; --dl:-9s"></span>
+        <span class="nf-tr" style="--n:30; --w:112px; --x:34vw; --t:18s; --dl:-16s"></span>
+        <span class="nf-tr" style="--n:33; --w:56px; --x:78vw; --t:23s; --dl:-2s"></span>
+        <span class="nf-tr" style="--n:36; --w:92px; --x:9vw; --t:29s; --dl:-21s"></span>
+        <span class="nf-tr" style="--n:40; --w:66px; --x:47vw; --t:34s; --dl:-11s"></span>
+      </div>
+      <p class="label cap"><span class="cap-no">Fig. 404</span> <span>Streamlines, no stone.</span></p>
+    </div>
   </main>
+
+  <footer class="foot foot--doc">
+    <div class="wrap">
+      <span class="rule"></span>
+      <div class="foot-grid">
+        <p class="label foot-legal">© 2026 Chasing Flow <span aria-hidden="true">·</span> Made in Switzerland</p>
+        <nav class="foot-nav" aria-label="Legal">
+          <a class="label" href="/impressum.html">Impressum</a>
+          <a class="label" href="/privacy.html">Privacy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
