@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Datenschutz — Huntmate</title>
-  <meta name="description" content="Datenschutzerklärung der Huntmate-App von Chasing Flow — keine Konten, kein Tracking, keine Analyse. Deine Daten bleiben auf deinem Gerät.">
+  <meta name="description" content="Datenschutzerklärung der Huntmate-App von Chasing Flow — keine Konten, kein Tracking, keine Analyse. Was auf deinem Gerät bleibt und was die App an Karten-, Wetter- und Apple-Dienste sendet.">
   <meta name="robots" content="noindex, follow">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f2f0ea" media="(prefers-color-scheme: light)">
@@ -48,7 +48,7 @@
     <div class="doc-body" id="de">
       <section>
         <h2 class="label">KURZFASSUNG</h2>
-        <p>Huntmate sammelt keine personenbezogenen Daten auf unseren Servern. Es gibt keine Benutzerkonten, kein Tracking und keine Analyse-Werkzeuge. Alle deine Einstellungen, Markierungen und Offline-Karten bleiben auf deinem Gerät. Huntmate richtet sich an erwachsene, patentierte Jägerinnen und Jäger.</p>
+        <p>Huntmate hat keine Benutzerkonten, kein Tracking, keine Werbung und keine Analyse-Werkzeuge. Wir erhalten und speichern keine Daten von dir: Deine Einstellungen, deine Home-Base, deine Markierungen und deine Offline-Karten bleiben auf deinem Gerät. Damit Karten, Höhenangaben, Routen, Jagdzonen und Wetter funktionieren, ruft die App Daten bei externen Diensten ab. Dabei gehen je nach Funktion Koordinaten — auch die deines Standorts — an diese Dienste. Welche das sind und was sie erhalten, steht unter «Datenübermittlung an Dritte». Huntmate richtet sich an erwachsene, patentierte Jägerinnen und Jäger.</p>
       </section>
 
       <section>
@@ -58,44 +58,64 @@
 
       <section>
         <h2 class="label">UNSER GRUNDSATZ</h2>
-        <p>Wir bauen Huntmate datensparsam: keine Benutzerkonten, keine Analyse- und keine Werbe-Werkzeuge. Soweit die DSGVO anwendbar ist, stützt sich die Bearbeitung auf die Erbringung der von dir angeforderten App-Funktion (Art. 6 Abs. 1 lit. b DSGVO) bzw. auf unser berechtigtes Interesse an einer funktionierenden, datensparsamen App (Art. 6 Abs. 1 lit. f DSGVO).</p>
+        <p>Wir bauen Huntmate datensparsam: keine Benutzerkonten, keine Analyse- und keine Werbe-Werkzeuge, kein eigener Server, der Daten von dir entgegennimmt. Soweit die DSGVO anwendbar ist, stützt sich die Bearbeitung auf die Erbringung der von dir angeforderten App-Funktion (Art. 6 Abs. 1 lit. b DSGVO) bzw. auf unser berechtigtes Interesse an einer funktionierenden, datensparsamen App (Art. 6 Abs. 1 lit. f DSGVO).</p>
       </section>
 
       <section>
         <h2 class="label">STANDORTDATEN</h2>
-        <p>Huntmate nutzt deinen Standort <strong>nur während der Nutzung der App</strong> («Bei Verwendung»), um:</p>
+        <p>Huntmate fragt die Standortfreigabe nur für die Nutzung der App an («Bei Verwendung»), nie für «Immer». Die App nutzt deinen Standort, um:</p>
         <ul role="list">
           <li>dich auf der Karte anzuzeigen,</li>
-          <li>dich in der Nähe von Jagdverbots- und Schutzzonen zu warnen,</li>
-          <li>den Heimweg zu berechnen.</li>
+          <li>dich in der Nähe von Jagdverbots- und Schutzzonen zu warnen und Jagdsektor und Zonen an deinem Standort anzuzeigen,</li>
+          <li>die Geländehöhe an deinem Standort anzuzeigen,</li>
+          <li>Routen zu berechnen — den Heimweg zur Home-Base oder den Weg zu einem Punkt, den du auf der Karte wählst,</li>
+          <li>auf deinen Wunsch deinen aktuellen Standort als Home-Base zu übernehmen.</li>
         </ul>
-        <p>Der Standort wird auf dem Gerät verarbeitet und <strong>nicht an uns übermittelt oder von uns gespeichert</strong>. Wenn du den Live-Tracker startest, aktualisiert Huntmate deine Position auch im Hintergrund weiter — für den Heimweg auf dem Sperrbildschirm, weiterhin nur auf deinem Gerät —, bis du den Tracker beendest. Du kannst die Standortfreigabe jederzeit in den iOS-Einstellungen widerrufen.</p>
+        <p>Dein Standort wird <strong>nicht an uns übermittelt und nicht von uns gespeichert</strong>. Die App wertet ihn auf dem Gerät aus. Für drei Funktionen sendet sie aber Koordinaten an externe Dienste:</p>
+        <ul role="list">
+          <li><strong>Geländehöhe:</strong> Liegt die Höhe für deinen Standort nicht bereits auf dem Gerät vor (aus einer früheren Abfrage oder aus einer heruntergeladenen Karte), fragt die App sie beim Bundesamt für Landestopografie swisstopo ab und übermittelt dazu die Koordinaten des Punktes.</li>
+          <li><strong>Routen:</strong> Für die Planung übermittelt die App an swisstopo den Kartenausschnitt, der Start und Ziel der Route umfasst — etwa deinen Standort und deine Home-Base —, um Wanderwege, Gewässer und Gelände zu laden.</li>
+          <li><strong>Home-Base aus dem Standort:</strong> Tippst du auf «Aktuellen Standort verwenden», sendet die App die Koordinaten deines Standorts an den Ortsdienst von Apple, um den Ortsnamen zu ermitteln.</li>
+        </ul>
+        <p>Wenn du den Live Tracker startest, aktualisiert Huntmate deine Position auch im Hintergrund weiter — für den Heimweg auf dem Sperrbildschirm —, bis du den Tracker beendest. Auch dabei fragt die App die Geländehöhe an deinem Standort bei swisstopo ab, wenn du dich rund 50 m weiterbewegt hast und die Höhe nicht auf dem Gerät vorliegt. Ohne Netz wird nichts übermittelt. Du kannst die Standortfreigabe jederzeit in den iOS-Einstellungen widerrufen.</p>
       </section>
 
       <section>
-        <h2 class="label">DATEN AN DRITTE — KARTEN &amp; WETTER</h2>
-        <p>Damit Karten und Wetter funktionieren, ruft die App Daten von externen Diensten ab. Dabei werden je nach Funktion Koordinaten (z. B. dein Standort oder das gewählte Kartengebiet) an den jeweiligen Dienst übermittelt — ausschliesslich zur Beantwortung der Anfrage in Echtzeit. Wir betreiben diese Dienste nicht und speichern die Anfragen nicht.</p>
+        <h2 class="label">DATENÜBERMITTLUNG AN DRITTE</h2>
+        <p>Die App ruft Daten von den folgenden Diensten ab — ausschliesslich zur Beantwortung der jeweiligen Anfrage. Jeder Dienst erfährt dabei technisch bedingt deine IP-Adresse und allgemeine Angaben zu App und Betriebssystem. Die App fügt keine Benutzer- oder Gerätekennung hinzu. Wir erhalten diese Anfragen nicht und speichern nichts davon. Ob und wie lange ein Dienst Anfragen protokolliert, richtet sich nach dessen eigenen Bestimmungen.</p>
         <ul role="list">
-          <li><strong>Bundesamt für Landestopografie swisstopo</strong> (geo.admin.ch, Schweiz) — Karten, Höhen- und Geländedaten.</li>
-          <li><strong>Kanton Graubünden / GeoGR</strong> (geo.gr.ch, Schweiz) — Jagd- und Schutzgebietsgeometrien.</li>
-          <li><strong>Wetter (MeteoSchweiz Open Data):</strong> Die Wettervorhersage stammt von MeteoSchweiz. Dein genauer Standort wird dafür <strong>nicht</strong> übermittelt — die App bestimmt lokal den nächstgelegenen Prognosepunkt (Ort/Gebiet) und lädt nur dessen vorberechnete Vorhersage von unserem Hosting-Dienst, GitHub Pages (GitHub, Inc., USA). GitHub kann dabei technische Daten wie deine IP-Adresse zu Sicherheits- und Betriebszwecken protokollieren.</li>
+          <li><strong>swisstopo, Kartenkacheln</strong> (wmts.geo.admin.ch, Schweiz) — welche Kartenkacheln geladen werden: jene des angezeigten Kartengebiets und jene eines Gebiets, das du für die Offline-Nutzung herunterlädst; beim Anzeigen der Karte zudem Kennung und Version der App.</li>
+          <li><strong>swisstopo, Geländedaten</strong> (3d.geo.admin.ch, Schweiz) — welche Geländekacheln geladen werden: für Offline-Karten und für den Kartenausschnitt einer geplanten Route.</li>
+          <li><strong>swisstopo, Höhen- und Objektabfragen</strong> (api3.geo.admin.ch, Schweiz) — (a) die Koordinaten eines einzelnen Punktes, um dessen Geländehöhe zu erhalten: dein Standort (in «Wo bin ich?» und im Live Tracker, dort auch im Hintergrund) oder ein Ort, den du markierst, auf der Karte gedrückt hältst oder misst (Home-Base, gespeicherter Punkt, Abschussort, Messpunkt, Windansicht); (b) für die Routenplanung der Kartenausschnitt um Start und Ziel, um Wanderwege und Gewässer zu laden.</li>
+          <li><strong>Kanton Graubünden / GeoGR</strong> (wfs.geo.gr.ch, Schweiz) — Jagd- und Schutzgebiete sowie Jagdsektoren. Die App lädt jeweils die Daten des ganzen Kantons; Koordinaten werden nicht übermittelt.</li>
+          <li><strong>Wetter</strong> (martinotschudi.github.io) — Die Vorhersage stammt von MeteoSchweiz (Open Data); wir veröffentlichen sie aufbereitet als statische Dateien auf GitHub Pages (GitHub, Inc., USA). Die App bestimmt auf dem Gerät den Prognosepunkt, der deiner Home-Base am nächsten liegt, und ruft nur dessen Datei ab. Übermittelt wird damit die Nummer dieses Prognosepunkts, nicht dein Standort. GitHub kann dabei technische Daten wie deine IP-Adresse zu Sicherheits- und Betriebszwecken protokollieren.</li>
+          <li><strong>Apple, Ortssuche</strong> — Suchst du deine Home-Base über einen Ortsnamen, geht der eingegebene Text an den Ortsdienst von Apple; übernimmst du deinen aktuellen Standort, gehen dessen Koordinaten dorthin (siehe «Standortdaten»). Setzt du die Home-Base auf der Karte, wird nichts an Apple gesendet. Es gelten die Datenschutzbestimmungen von Apple.</li>
+          <li><strong>Apple, Update-Prüfung</strong> (itunes.apple.com) — Beim Start fragt die App im Schweizer App Store nach, ob eine neuere Version vorliegt. Übermittelt wird die Kennung der App, keine Angabe zu dir.</li>
         </ul>
+        <p>Tippst du in der App auf einen Link (z. B. Quellenangaben, diese Datenschutzerklärung, die Rega-App im App Store), öffnet iOS die Seite im Browser; dort gelten die Bestimmungen des jeweiligen Anbieters. Teilst du einen Standort, einen Abschussort oder eine Route, enthält der geteilte Text Koordinaten und einen Link auf map.geo.admin.ch; an wen er geht, bestimmst du.</p>
         <p>Es findet <strong>kein App-übergreifendes Tracking</strong> statt. Die App enthält keine Werbe-SDKs und keine Analyse-SDKs.</p>
       </section>
 
       <section>
         <h2 class="label">DATENÜBERMITTLUNG INS AUSLAND</h2>
-        <p>Chasing Flow hat den Sitz in der Schweiz und speichert selbst keine personenbezogenen Daten von dir. Die Karten- und Geodaten stammen von Schweizer Stellen (swisstopo, Kanton Graubünden). Die vorberechnete Wettervorhersage lädt die App von GitHub Pages (GitHub, Inc., USA); dabei kann deine IP-Adresse in die USA übermittelt werden. Diese Übermittlung erfolgt in Echtzeit und ausschliesslich, weil sie zur Bereitstellung der von dir angeforderten Funktion erforderlich ist.</p>
+        <p>Chasing Flow hat den Sitz in der Schweiz und speichert selbst keine personenbezogenen Daten von dir. Die Karten- und Geodaten stammen von Schweizer Stellen (swisstopo, Kanton Graubünden). Die vorberechnete Wettervorhersage lädt die App von GitHub Pages (GitHub, Inc., USA); die Ortssuche für die Home-Base und die Update-Prüfung laufen über Dienste von Apple, die auch ausserhalb der Schweiz und des EWR bearbeitet werden können. Dabei können deine IP-Adresse und — bei der Ortssuche — der eingegebene Ortsname oder die Koordinaten deines Standorts ins Ausland, namentlich in die USA, übermittelt werden. Diese Übermittlung erfolgt in Echtzeit und ausschliesslich, weil sie zur Bereitstellung der jeweiligen App-Funktion erforderlich ist.</p>
       </section>
 
       <section>
-        <h2 class="label">WILDHÜTER-VERZEICHNIS</h2>
-        <p>Die App zeigt die dienstlichen Kontaktdaten der Bündner Wildhüter (Name, Diensttelefon, E-Mail, Ort) an, damit du die zuständige Wildhut erreichen kannst. Quelle: öffentliches Verzeichnis des Amts für Jagd und Fischerei Graubünden (gr.ch). Korrektur- oder Löschwünsche: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
+        <h2 class="label">DATEN AUF DEINEM GERÄT</h2>
+        <p>Huntmate speichert auf deinem Gerät: deine Einstellungen, deine Home-Base, gespeicherte Punkte (Name, Kommentar, Koordinaten), deine Abschussliste, heruntergeladene Karten-, Gelände- und Zonendaten, die letzte Wettervorhersage sowie abgefragte Geländehöhen mit den zugehörigen, auf 10 m gerundeten Koordinaten — darunter auch Punkte, an denen du «Wo bin ich?» oder den Live Tracker genutzt hast. Den zurückgelegten Weg des Live Trackers speichert die App nicht.</p>
+        <p>Nutzt du iOS-Backups (iCloud oder Computer), sind diese Daten darin enthalten; heruntergeladene Offline-Karten sind davon ausgenommen. Wir haben auf dein Gerät und deine Backups keinen Zugriff. Löschst du die App, entfernt iOS ihre Daten vom Gerät.</p>
+        <p>iOS kann der App Absturz- und Leistungsberichte (MetricKit) bereitstellen. Die App legt sie nur auf dem Gerät ab und sendet sie nicht weiter.</p>
+      </section>
+
+      <section>
+        <h2 class="label">WILDHÜTER- UND NACHSUCHE-VERZEICHNIS</h2>
+        <p>Die App zeigt die dienstlichen Kontaktdaten der Bündner Wildhüter (Name, Diensttelefon, E-Mail, Ort) an, damit du die zuständige Wildhut erreichen kannst. Quelle: öffentliches Verzeichnis des Amts für Jagd und Fischerei Graubünden (gr.ch). Für die Nachsuche zeigt sie zudem die Schweisshundezentralen des Bündner Schweisshunde-Clubs (Name der Kontaktperson, Telefon, Ort, vereinzelt E-Mail); Quelle: bsc-gr.ch. Das Verzeichnis ist in der App enthalten und wird nicht nachgeladen. Korrektur- oder Löschwünsche: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
       </section>
 
       <section>
         <h2 class="label">DEINE RECHTE</h2>
-        <p>Im Rahmen des anwendbaren Rechts (revDSG, gegebenenfalls DSGVO) hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch sowie das Recht, dich bei der zuständigen Aufsichtsbehörde zu beschweren (in der Schweiz: EDÖB; im EU-/EWR-Raum bei der für dich zuständigen Datenschutzaufsichtsbehörde). Da Huntmate keine personenbezogenen Daten auf unseren Servern speichert, gibt es serverseitig nichts zu löschen; Geräte- und App-Berechtigungen verwaltest du in den iOS-Einstellungen. Für Anliegen: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
+        <p>Im Rahmen des anwendbaren Rechts (revDSG, gegebenenfalls DSGVO) hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch sowie das Recht, dich bei der zuständigen Aufsichtsbehörde zu beschweren (in der Schweiz: EDÖB; im EU-/EWR-Raum bei der für dich zuständigen Datenschutzaufsichtsbehörde). Da Huntmate keine personenbezogenen Daten auf unseren Servern speichert, gibt es serverseitig nichts zu löschen; die Daten auf deinem Gerät löschst du, indem du die App löschst, und Geräte- und App-Berechtigungen verwaltest du in den iOS-Einstellungen. Für Anliegen: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
       </section>
 
       <section>
@@ -110,7 +130,7 @@
 
       <section>
         <h2 class="label">STAND</h2>
-        <p>Juli 2026</p>
+        <p>November 2026 (Huntmate 1.4)</p>
       </section>
     </div>
 
@@ -119,7 +139,7 @@
       <p class="doc-lang">ITALIANO</p>
       <section>
         <h2 class="label">IN BREVE</h2>
-        <p>Huntmate non raccoglie dati personali sui nostri server. Nessun account, nessun tracciamento, nessuno strumento di analisi. Tutte le impostazioni, i segnaposti e le mappe offline restano sul tuo dispositivo. Huntmate è rivolta a cacciatrici e cacciatori adulti con patente.</p>
+        <p>Huntmate non ha account, né tracciamento, né pubblicità, né strumenti di analisi. Non riceviamo e non conserviamo alcun dato che ti riguarda: le tue impostazioni, la tua home base, i tuoi segnaposti e le tue mappe offline restano sul tuo dispositivo. Per far funzionare mappe, quote, percorsi, zone di caccia e meteo, l'app richiama dati da servizi esterni. A seconda della funzione vengono trasmesse coordinate — anche quelle della tua posizione — a questi servizi. Quali sono e che cosa ricevono è descritto in «Trasmissione a terzi». Huntmate è rivolta a cacciatrici e cacciatori adulti con patente.</p>
       </section>
 
       <section>
@@ -129,44 +149,64 @@
 
       <section>
         <h2 class="label">IL NOSTRO PRINCIPIO</h2>
-        <p>Sviluppiamo Huntmate all'insegna della minimizzazione dei dati: nessun account, nessuno strumento di analisi né pubblicitario. Ove si applichi il GDPR, il trattamento si fonda sull'erogazione della funzione dell'app da te richiesta (art. 6 par. 1 lett. b GDPR) o sul nostro legittimo interesse a un'app funzionante e rispettosa della minimizzazione dei dati (art. 6 par. 1 lett. f GDPR).</p>
+        <p>Sviluppiamo Huntmate all'insegna della minimizzazione dei dati: nessun account, nessuno strumento di analisi né pubblicitario, nessun server nostro che riceva dati da te. Ove si applichi il GDPR, il trattamento si fonda sull'erogazione della funzione dell'app da te richiesta (art. 6 par. 1 lett. b GDPR) o sul nostro legittimo interesse a un'app funzionante e rispettosa della minimizzazione dei dati (art. 6 par. 1 lett. f GDPR).</p>
       </section>
 
       <section>
         <h2 class="label">DATI DI POSIZIONE</h2>
-        <p>Huntmate usa la tua posizione <strong>solo durante l'uso dell'app</strong> («Durante l'uso») per:</p>
+        <p>Huntmate chiede l'autorizzazione alla posizione solo durante l'uso dell'app («Durante l'uso»), mai «Sempre». L'app usa la tua posizione per:</p>
         <ul role="list">
           <li>mostrarti sulla mappa,</li>
-          <li>avvisarti in prossimità di bandite di caccia e zone di protezione,</li>
-          <li>calcolare il percorso di rientro.</li>
+          <li>avvisarti in prossimità di bandite di caccia e zone di protezione e mostrarti il settore di caccia e le zone in cui ti trovi,</li>
+          <li>mostrare la quota del terreno nel punto in cui ti trovi,</li>
+          <li>calcolare percorsi — il rientro alla home base o il percorso verso un punto che scegli sulla mappa,</li>
+          <li>su tua richiesta, usare la tua posizione attuale come home base.</li>
         </ul>
-        <p>La posizione è elaborata sul dispositivo e <strong>non viene trasmessa a noi né da noi conservata</strong>. Se avvii il tracker dal vivo, Huntmate continua ad aggiornare la tua posizione anche in background — per il rientro sulla schermata di blocco, sempre solo sul tuo dispositivo — finché non fermi il tracker. Puoi revocare l'autorizzazione in qualsiasi momento nelle impostazioni di iOS.</p>
+        <p>La tua posizione <strong>non viene trasmessa a noi né da noi conservata</strong>. L'app la elabora sul dispositivo. Per tre funzioni invia però coordinate a servizi esterni:</p>
+        <ul role="list">
+          <li><strong>Quota del terreno:</strong> se la quota della tua posizione non è già presente sul dispositivo (da una richiesta precedente o da una mappa scaricata), l'app la richiede all'Ufficio federale di topografia swisstopo trasmettendo le coordinate del punto.</li>
+          <li><strong>Percorsi:</strong> per la pianificazione l'app trasmette a swisstopo il riquadro di mappa che comprende partenza e arrivo del percorso — ad esempio la tua posizione e la tua home base —, per caricare sentieri, acque e terreno.</li>
+          <li><strong>Home base dalla posizione:</strong> se tocchi «Usa la posizione attuale», l'app invia le coordinate della tua posizione al servizio di localizzazione di Apple per ricavare il nome della località.</li>
+        </ul>
+        <p>Se avvii il live tracker, Huntmate continua ad aggiornare la tua posizione anche in background — per il rientro sulla schermata di blocco — finché non fermi il tracker. Anche in questo caso l'app richiede a swisstopo la quota del terreno nella tua posizione, quando ti sei spostato di circa 50 m e la quota non è presente sul dispositivo. Senza rete non viene trasmesso nulla. Puoi revocare l'autorizzazione in qualsiasi momento nelle impostazioni di iOS.</p>
       </section>
 
       <section>
-        <h2 class="label">DATI A TERZI — MAPPE E METEO</h2>
-        <p>Per far funzionare mappe e meteo, l'app richiama dati da servizi esterni. A seconda della funzione vengono trasmesse coordinate (ad es. la tua posizione o l'area di mappa scelta) al rispettivo servizio, esclusivamente per rispondere alla richiesta in tempo reale. Non gestiamo questi servizi e non conserviamo le richieste.</p>
+        <h2 class="label">TRASMISSIONE A TERZI</h2>
+        <p>L'app richiama dati dai servizi seguenti, esclusivamente per rispondere alla singola richiesta. Per ragioni tecniche ogni servizio viene a conoscenza del tuo indirizzo IP e di informazioni generali sull'app e sul sistema operativo. L'app non aggiunge alcun identificativo dell'utente o del dispositivo. Noi non riceviamo queste richieste e non ne conserviamo nulla. Se e per quanto tempo un servizio registra le richieste dipende dalle sue disposizioni.</p>
         <ul role="list">
-          <li><strong>Ufficio federale di topografia swisstopo</strong> (geo.admin.ch, Svizzera) — mappe, altimetria, terreno.</li>
-          <li><strong>Cantone dei Grigioni / GeoGR</strong> (geo.gr.ch, Svizzera) — geometrie delle zone di caccia e protezione.</li>
-          <li><strong>Meteo (MeteoSvizzera Open Data):</strong> le previsioni provengono da MeteoSvizzera. La tua posizione esatta <strong>non</strong> viene trasmessa: l'app individua localmente il punto di previsione più vicino (località/zona) e ne scarica solo la previsione precalcolata dal nostro servizio di hosting, GitHub Pages (GitHub, Inc., USA). GitHub può registrare dati tecnici come il tuo indirizzo IP per finalità di sicurezza e operative.</li>
+          <li><strong>swisstopo, tasselli di mappa</strong> (wmts.geo.admin.ch, Svizzera) — quali tasselli di mappa sono caricati: quelli dell'area visualizzata e quelli di un'area che scarichi per l'uso offline; durante la visualizzazione della mappa anche l'identificativo e la versione dell'app.</li>
+          <li><strong>swisstopo, dati del terreno</strong> (3d.geo.admin.ch, Svizzera) — quali tasselli del terreno sono caricati: per le mappe offline e per il riquadro di un percorso pianificato.</li>
+          <li><strong>swisstopo, richieste di quota e di oggetti</strong> (api3.geo.admin.ch, Svizzera) — (a) le coordinate di un singolo punto, per ottenerne la quota: la tua posizione (in «Dove sono?» e nel live tracker, lì anche in background) oppure un luogo che segni, che tieni premuto sulla mappa o che misuri (home base, punto salvato, luogo di abbattimento, punto di misura, vista del vento); (b) per la pianificazione del percorso il riquadro di mappa attorno a partenza e arrivo, per caricare sentieri e acque.</li>
+          <li><strong>Cantone dei Grigioni / GeoGR</strong> (wfs.geo.gr.ch, Svizzera) — zone di caccia e di protezione e settori di caccia. L'app scarica ogni volta i dati dell'intero Cantone; non vengono trasmesse coordinate.</li>
+          <li><strong>Meteo</strong> (martinotschudi.github.io) — le previsioni provengono da MeteoSvizzera (Open Data); le pubblichiamo elaborate come file statici su GitHub Pages (GitHub, Inc., USA). L'app individua sul dispositivo il punto di previsione più vicino alla tua home base e ne scarica solo il file. Viene quindi trasmesso il numero di quel punto di previsione, non la tua posizione. GitHub può registrare dati tecnici come il tuo indirizzo IP per finalità di sicurezza e operative.</li>
+          <li><strong>Apple, ricerca di località</strong> — se cerchi la tua home base tramite il nome di una località, il testo inserito viene inviato al servizio di localizzazione di Apple; se usi la tua posizione attuale, vi vengono inviate le sue coordinate (vedi «Dati di posizione»). Se scegli la home base sulla mappa, ad Apple non viene inviato nulla. Valgono le disposizioni sulla privacy di Apple.</li>
+          <li><strong>Apple, verifica degli aggiornamenti</strong> (itunes.apple.com) — all'avvio l'app chiede all'App Store svizzero se è disponibile una versione più recente. Viene trasmesso l'identificativo dell'app, nessuna informazione su di te.</li>
         </ul>
+        <p>Se nell'app tocchi un link (ad es. le fonti, questa informativa, l'app Rega nell'App Store), iOS apre la pagina nel browser; lì valgono le disposizioni del rispettivo fornitore. Se condividi una posizione, un luogo di abbattimento o un percorso, il testo condiviso contiene coordinate e un link a map.geo.admin.ch; sei tu a decidere a chi inviarlo.</p>
         <p>Non avviene <strong>alcun tracciamento tra app</strong>. L'app non contiene SDK pubblicitari né di analisi.</p>
       </section>
 
       <section>
         <h2 class="label">TRASFERIMENTO DI DATI ALL'ESTERO</h2>
-        <p>Chasing Flow ha sede in Svizzera e non conserva essa stessa dati personali che ti riguardano. I dati cartografici e geografici provengono da enti svizzeri (swisstopo, Cantone dei Grigioni). La previsione meteo precalcolata viene scaricata da GitHub Pages (GitHub, Inc., USA); in tale occasione il tuo indirizzo IP può essere trasmesso negli Stati Uniti. Questo trasferimento avviene in tempo reale ed esclusivamente perché necessario a fornire la funzione da te richiesta.</p>
+        <p>Chasing Flow ha sede in Svizzera e non conserva essa stessa dati personali che ti riguardano. I dati cartografici e geografici provengono da enti svizzeri (swisstopo, Cantone dei Grigioni). La previsione meteo precalcolata viene scaricata da GitHub Pages (GitHub, Inc., USA); la ricerca di località per la home base e la verifica degli aggiornamenti passano per servizi di Apple, che possono essere trattati anche al di fuori della Svizzera e del SEE. In tale occasione il tuo indirizzo IP e — per la ricerca di località — il nome inserito o le coordinate della tua posizione possono essere trasmessi all'estero, in particolare negli Stati Uniti. Questo trasferimento avviene in tempo reale ed esclusivamente perché necessario a fornire la rispettiva funzione dell'app.</p>
       </section>
 
       <section>
-        <h2 class="label">ELENCO DEI GUARDIACACCIA</h2>
-        <p>L'app mostra i contatti di servizio dei guardiacaccia grigionesi (nome, telefono di servizio, e-mail, località) per permetterti di raggiungere la guardiacaccia competente. Fonte: elenco pubblico dell'Ufficio per la caccia e la pesca dei Grigioni (gr.ch). Richieste di correzione o rimozione: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
+        <h2 class="label">DATI SUL TUO DISPOSITIVO</h2>
+        <p>Huntmate conserva sul tuo dispositivo: le tue impostazioni, la tua home base, i punti salvati (nome, commento, coordinate), la tua lista degli abbattimenti, i dati di mappa, del terreno e delle zone scaricati, l'ultima previsione meteo e le quote del terreno richieste con le relative coordinate arrotondate a 10 m — tra cui anche punti in cui hai usato «Dove sono?» o il live tracker. Il tragitto percorso con il live tracker non viene salvato.</p>
+        <p>Se usi i backup di iOS (iCloud o computer), questi dati vi sono inclusi; le mappe offline scaricate ne sono escluse. Non abbiamo accesso al tuo dispositivo né ai tuoi backup. Se elimini l'app, iOS ne rimuove i dati dal dispositivo.</p>
+        <p>iOS può fornire all'app rapporti su arresti anomali e prestazioni (MetricKit). L'app li conserva solo sul dispositivo e non li inoltra.</p>
+      </section>
+
+      <section>
+        <h2 class="label">ELENCO DEI GUARDIACACCIA E DELLA RICERCA</h2>
+        <p>L'app mostra i contatti di servizio dei guardiacaccia grigionesi (nome, telefono di servizio, e-mail, località) per permetterti di raggiungere la guardiacaccia competente. Fonte: elenco pubblico dell'Ufficio per la caccia e la pesca dei Grigioni (gr.ch). Per la ricerca di selvaggina ferita mostra inoltre le centrali dei cani da traccia del Bündner Schweisshunde-Club (nome della persona di contatto, telefono, località, in singoli casi e-mail); fonte: bsc-gr.ch. L'elenco è contenuto nell'app e non viene scaricato. Richieste di correzione o rimozione: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
       </section>
 
       <section>
         <h2 class="label">I TUOI DIRITTI</h2>
-        <p>Nei limiti del diritto applicabile (nLPD e, se del caso, GDPR) hai diritto di accesso, rettifica, cancellazione, limitazione e opposizione, nonché il diritto di presentare reclamo all'autorità di controllo competente (in Svizzera: IFPDT; nell'area UE/SEE presso l'autorità di protezione dei dati competente per te). Poiché Huntmate non conserva dati personali sui nostri server, non c'è nulla da cancellare lato server; le autorizzazioni del dispositivo e dell'app si gestiscono nelle impostazioni di iOS. Per qualsiasi richiesta: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
+        <p>Nei limiti del diritto applicabile (nLPD e, se del caso, GDPR) hai diritto di accesso, rettifica, cancellazione, limitazione e opposizione, nonché il diritto di presentare reclamo all'autorità di controllo competente (in Svizzera: IFPDT; nell'area UE/SEE presso l'autorità di protezione dei dati competente per te). Poiché Huntmate non conserva dati personali sui nostri server, non c'è nulla da cancellare lato server; i dati sul dispositivo li cancelli eliminando l'app, e le autorizzazioni del dispositivo e dell'app si gestiscono nelle impostazioni di iOS. Per qualsiasi richiesta: <a href="mailto:marti.tschudi@gmail.com">marti.tschudi@gmail.com</a>.</p>
       </section>
 
       <section>
@@ -181,7 +221,7 @@
 
       <section>
         <h2 class="label">AGGIORNATO</h2>
-        <p>Luglio 2026</p>
+        <p>Novembre 2026 (Huntmate 1.4)</p>
       </section>
     </div>
 
